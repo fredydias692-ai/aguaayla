@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.title">Geniayla Essência | Água Pura, Vida Segura</title>
+<meta name="description" content="Geniayla Essência (Água Ayla) — água purificada de qualidade com entrega ao domicílio em Luanda. Preços acessíveis e água segura para a sua família.">
+<meta name="keywords" content="água purificada Luanda, entrega de água ao domicílio Angola, água potável Luanda, Geniayla Essência, Água Ayla, purified water Luanda">
+<meta property="og:title" content="Geniayla Essência | Água Pura, Vida Segura">
+<meta property="og:description" content="Água purificada de qualidade com entrega ao domicílio em Luanda.">
+<meta property="og:type" content="website">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2A6B;--navy-deep:#081E4D;--red:#E1121C;--red-dark:#B60D15;
+  --water:#1CA7EC;--water-light:#EAF4FF;--ink:#16233d;--muted:#5b6b85;
+  --white:#fff;--bg-soft:#f5f9ff;--line:#e2e9f5;
+  --radius:16px;--shadow:0 10px 30px rgba(11,42,107,.10);--shadow-lg:0 24px 60px rgba(11,42,107,.16);--maxw:1160px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Montserrat',sans-serif;line-height:1.15;color:var(--navy)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.eyebrow{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.74rem;color:var(--red);margin-bottom:14px}
+.section{padding:88px 0;position:relative}
+.section-head{max-width:730px;margin:0 auto 52px;text-align:center}
+.section-head h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800}
+.section-head p{color:var(--muted);margin-top:14px;font-size:1.05rem}
+.gr-text{background:linear-gradient(90deg,var(--navy),var(--water));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+/* Scroll progress */
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--water),var(--red));z-index:100;transition:width .1s}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.98rem;padding:14px 26px;border-radius:50px;border:2px solid transparent;cursor:pointer;transition:.25s;white-space:nowrap}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 10px 24px rgba(225,18,28,.28)}
+.btn-primary:hover{background:var(--red-dark);transform:translateY(-2px)}
+.btn-wa{background:#25D366;color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.30)}
+.btn-wa:hover{background:#1eb257;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-light:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Montserrat',sans-serif;font-weight:800;color:var(--navy)}
+.brand img{height:44px;width:auto;border-radius:8px}
+.brand .bt{display:flex;flex-direction:column;line-height:1.05}
+.brand .bt b{font-size:1.06rem;letter-spacing:.02em}
+.brand .bt span{font-size:.66rem;font-weight:600;color:var(--red);letter-spacing:.16em;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:26px}
+.nav-links a{font-family:'Montserrat',sans-serif;font-weight:600;font-size:.95rem;color:var(--ink);transition:.2s;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--red);transition:.25s}
+.nav-links a:hover{color:var(--red)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:12px}
+
+/* Language switcher */
+.lang{display:flex;background:var(--bg-soft);border:1px solid var(--line);border-radius:50px;padding:3px;gap:2px}
+.lang-btn{border:none;background:none;cursor:pointer;font-family:'Montserrat';font-weight:700;font-size:.78rem;color:var(--muted);padding:6px 11px;border-radius:50px;transition:.2s;letter-spacing:.03em}
+.lang-btn:hover{color:var(--navy)}
+.lang-btn.active{background:var(--navy);color:#fff}
+
+.menu-toggle{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.menu-toggle span{width:26px;height:3px;background:var(--navy);border-radius:3px;transition:.3s}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(135deg,var(--navy-deep) 0%,var(--navy) 55%,#0e3a8f 100%);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(28,167,236,.35),transparent 45%),radial-gradient(circle at 12% 88%,rgba(225,18,28,.22),transparent 42%)}
+.bubbles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.bubbles i{position:absolute;bottom:-60px;background:rgba(255,255,255,.10);border-radius:50%;animation:rise linear infinite}
+.bubbles i:nth-child(1){left:8%;width:34px;height:34px;animation-duration:14s}
+.bubbles i:nth-child(2){left:24%;width:18px;height:18px;animation-duration:10s;animation-delay:2s}
+.bubbles i:nth-child(3){left:46%;width:46px;height:46px;animation-duration:18s;animation-delay:1s}
+.bubbles i:nth-child(4){left:66%;width:22px;height:22px;animation-duration:12s;animation-delay:3s}
+.bubbles i:nth-child(5){left:82%;width:30px;height:30px;animation-duration:16s}
+.bubbles i:nth-child(6){left:92%;width:14px;height:14px;animation-duration:9s;animation-delay:2s}
+@keyframes rise{to{transform:translateY(-115vh);opacity:.2}}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:84px 0 110px}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5vw,3.7rem);font-weight:900;letter-spacing:-.01em}
+.hero h1 .accent{color:#7ec8f5}
+.hero .slogan{display:inline-block;background:var(--red);color:#fff;font-family:'Montserrat';font-weight:800;padding:7px 16px;border-radius:8px;font-size:.9rem;letter-spacing:.05em;margin-bottom:22px;transform:rotate(-1deg)}
+.hero p.lead{font-size:1.14rem;color:#d7e3f7;margin:22px 0 30px;max-width:520px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-stats{display:flex;gap:30px;margin-top:40px;flex-wrap:wrap}
+.hero-stats .st b{font-family:'Montserrat';font-weight:800;font-size:1.7rem;color:#fff;display:block}
+.hero-stats .st span{font-size:.82rem;color:#a9bfe4}
+.hero-visual{position:relative}
+.hero-card{background:#fff;border-radius:22px;padding:14px;box-shadow:var(--shadow-lg);transform:rotate(1.5deg);animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:rotate(1.5deg) translateY(0)}50%{transform:rotate(1.5deg) translateY(-12px)}}
+.hero-card img{border-radius:14px;width:100%;height:auto}
+.hero-badge{position:absolute;bottom:-18px;left:-18px;background:#fff;color:var(--navy);border-radius:14px;padding:14px 18px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:12px;font-family:'Montserrat';font-weight:700;font-size:.9rem}
+.hero-badge .dot{width:42px;height:42px;border-radius:50%;background:var(--water-light);display:grid;place-items:center;font-size:1.3rem}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;line-height:0}
+.wave svg{width:100%;height:70px;display:block}
+
+/* Trust bar */
+.trust{background:var(--water-light);border-bottom:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:30px 0}
+.trust-item{display:flex;align-items:center;gap:14px}
+.trust-item .ic{width:48px;height:48px;flex:none;border-radius:12px;background:#fff;display:grid;place-items:center;font-size:1.4rem;box-shadow:var(--shadow)}
+.trust-item b{font-family:'Montserrat';font-size:.98rem;color:var(--navy);display:block}
+.trust-item span{font-size:.82rem;color:var(--muted)}
+
+/* Sobre */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-media{position:relative}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow-lg);width:100%}
+.about-media .tag{position:absolute;top:18px;left:18px;background:var(--red);color:#fff;font-family:'Montserrat';font-weight:700;font-size:.8rem;padding:8px 14px;border-radius:50px}
+.about-text h2{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:800;margin-bottom:8px}
+.about-text .lead{color:var(--muted);font-size:1.06rem;margin:16px 0}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.value{background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;padding:18px}
+.value .em{font-size:1.5rem}
+.value b{font-family:'Montserrat';display:block;margin:6px 0 3px;color:var(--navy)}
+.value span{font-size:.88rem;color:var(--muted)}
+.mission{margin-top:26px;background:linear-gradient(120deg,var(--navy),#0e3a8f);color:#fff;border-radius:var(--radius);padding:26px 28px}
+.mission b{font-family:'Montserrat';color:#7ec8f5;text-transform:uppercase;letter-spacing:.1em;font-size:.75rem}
+.mission p{margin-top:8px;font-size:1.12rem;font-weight:600;line-height:1.5}
+
+/* Produtos */
+#produtos{background:var(--bg-soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.28s;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent}
+.card-media{height:210px;background:linear-gradient(160deg,#f4faff,#dcefff 60%,#cfe6fb);display:grid;place-items:center;padding:18px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.card-media::after{content:"";position:absolute;top:-30%;left:-20%;width:70%;height:160%;background:linear-gradient(120deg,rgba(255,255,255,.5),transparent);transform:rotate(12deg)}
+.card-media img{max-height:100%;width:auto;filter:drop-shadow(0 12px 18px rgba(11,42,107,.18));transition:.4s;position:relative;z-index:1}
+.card:hover .card-media img{transform:scale(1.05) translateY(-4px)}
+.card-body{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.card.pop{border:2px solid var(--red)}
+.card .flag{position:absolute;top:16px;right:-40px;background:var(--red);color:#fff;font-family:'Montserrat';font-weight:700;font-size:.66rem;letter-spacing:.06em;padding:5px 44px;transform:rotate(45deg)}
+.card h3{font-size:1.25rem;font-weight:800;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+.card ul{list-style:none;margin-bottom:20px}
+.card ul li{font-size:.92rem;padding:6px 0 6px 26px;position:relative;color:var(--ink)}
+.card ul li::before{content:"✓";position:absolute;left:0;color:var(--water);font-weight:800}
+.card .price{font-family:'Montserrat';font-weight:800;color:var(--navy);font-size:1.35rem;margin-bottom:16px;margin-top:auto}
+.card .price small{display:block;font-weight:600;color:var(--muted);font-size:.72rem;letter-spacing:.04em;margin-top:2px}
+.prod-note{text-align:center;max-width:720px;margin:40px auto 0;color:var(--muted);font-size:.9rem;background:var(--water-light);border:1px solid var(--line);border-radius:12px;padding:16px 22px}
+.card .btn{width:100%;justify-content:center}
+
+/* Como funciona */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;position:relative}
+.step{text-align:center;padding:34px 26px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);position:relative;transition:.25s}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.step .num{width:56px;height:56px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Montserrat';font-weight:800;font-size:1.4rem;display:grid;place-items:center;margin:0 auto 18px}
+.step .em{font-size:1.8rem;margin-bottom:10px}
+.step h3{font-size:1.15rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.93rem}
+
+/* Serviços */
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.svc-item{text-align:center;padding:30px 22px;border-radius:var(--radius);border:1px solid var(--line);transition:.25s}
+.svc-item:hover{background:var(--navy);border-color:transparent;transform:translateY(-5px)}
+.svc-item:hover *{color:#fff}
+.svc-item:hover .s-ic{background:rgba(255,255,255,.15)}
+.s-ic{width:70px;height:70px;border-radius:50%;background:var(--water-light);display:grid;place-items:center;font-size:2rem;margin:0 auto 18px;transition:.25s}
+.svc-item h3{font-size:1.12rem;margin-bottom:8px}
+.svc-item p{font-size:.9rem;color:var(--muted)}
+.future{margin-top:44px;background:var(--water-light);border-radius:var(--radius);padding:30px 34px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;justify-content:center;text-align:center}
+.future .fi{font-family:'Montserrat';font-weight:700;color:var(--navy);display:flex;align-items:center;gap:10px}
+
+/* Diferenciação */
+#porque{background:linear-gradient(135deg,var(--navy-deep),var(--navy));color:#fff}
+#porque .section-head h2{color:#fff}
+#porque .section-head p{color:#c3d3ef}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.why-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:28px 26px;transition:.25s}
+.why-item:hover{background:rgba(255,255,255,.11);transform:translateY(-4px)}
+.why-item .n{font-family:'Montserrat';font-weight:900;font-size:2rem;color:#7ec8f5;margin-bottom:8px}
+.why-item h3{color:#fff;font-size:1.18rem;margin-bottom:8px}
+.why-item p{color:#c3d3ef;font-size:.94rem}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden;background:#fff}
+.faq-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:20px 24px;font-family:'Montserrat';font-weight:700;font-size:1.02rem;color:var(--navy);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq-q .pm{flex:none;width:28px;height:28px;border-radius:50%;background:var(--water-light);display:grid;place-items:center;color:var(--water);font-size:1.2rem;transition:.3s}
+.faq-item.open .pm{transform:rotate(45deg);background:var(--red);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted)}
+.faq-a p{padding:0 24px 22px;font-size:.96rem}
+
+/* Contacto */
+#contacto{background:var(--bg-soft)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:46px}
+.contact-info h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800;margin-bottom:14px}
+.contact-info>p{color:var(--muted);margin-bottom:28px}
+.ci-list{display:flex;flex-direction:column;gap:16px}
+.ci{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:.2s}
+.ci:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.ci .ic{width:50px;height:50px;flex:none;border-radius:12px;background:var(--water-light);display:grid;place-items:center;font-size:1.35rem}
+.ci b{font-family:'Montserrat';color:var(--navy);display:block;font-size:.95rem}
+.ci span{color:var(--muted);font-size:.92rem}
+.form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow)}
+.form h3{margin-bottom:6px;font-size:1.3rem}
+.form p{color:var(--muted);font-size:.9rem;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{font-family:'Montserrat';font-weight:600;font-size:.85rem;color:var(--navy);display:block;margin-bottom:7px}
+.field input,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:13px 15px;font-family:'Open Sans';font-size:.95rem;transition:.2s;background:#fbfdff}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--water);background:#fff}
+.field textarea{resize:vertical;min-height:110px}
+.form .btn{width:100%;justify-content:center}
+
+/* Footer */
+footer{background:var(--navy-deep);color:#c3d3ef;padding:60px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+.foot-brand .brand{color:#fff;margin-bottom:16px}
+.foot-brand .brand .bt b{color:#fff}
+.foot-brand p{font-size:.92rem;color:#a9bfe4;max-width:280px}
+.foot-col h4{color:#fff;font-size:.98rem;margin-bottom:16px}
+.foot-col a,.foot-col p{display:block;color:#a9bfe4;font-size:.9rem;margin-bottom:10px;transition:.2s}
+.foot-col a:hover{color:#fff}
+.foot-legal{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;color:#8ba3cf}
+.social{display:flex;gap:10px;margin-top:16px}
+.social a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:1.1rem;transition:.2s}
+.social a:hover{background:var(--red);transform:translateY(-3px)}
+
+/* Floating buttons */
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.45);font-size:1.9rem;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+#toTop{position:fixed;bottom:96px;right:24px;z-index:60;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;border:none;cursor:pointer;font-size:1.2rem;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow-lg)}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--red)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+  .hero-inner{grid-template-columns:1fr;gap:40px;padding-bottom:120px}
+  .hero-visual{max-width:440px}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .trust-grid{grid-template-columns:1fr 1fr}
+  .cards,.why,.svc,.steps{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:680px){
+  .section{padding:64px 0}
+  .nav-links{position:fixed;top:74px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:10px 22px 22px;border-bottom:1px solid var(--line);transform:translateY(-160%);transition:.35s;box-shadow:var(--shadow)}
+  .nav-links.show{transform:translateY(0)}
+  .nav-links a{padding:14px 0;border-bottom:1px solid var(--line);width:100%}
+  .menu-toggle{display:flex}
+  .nav-cta .btn-ghost{display:none}
+  .cards,.why,.svc,.steps,.trust-grid,.values,.foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:22px}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<!-- HEADER -->
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="brand">
+      <img src="logo.jpg" alt="Logótipo Geniayla Essência">
+      <span class="bt"><b>Geniayla Essência</b><span>Água Ayla</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio" data-i18n="nav.home">Início</a>
+      <a href="#sobre" data-i18n="nav.about">Sobre Nós</a>
+      <a href="#produtos" data-i18n="nav.products">Produtos</a>
+      <a href="#servicos" data-i18n="nav.services">Serviços</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang" role="group" aria-label="Idioma">
+        <button class="lang-btn active" data-lang="pt">PT</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+      </div>
+      <a href="https://wa.me/244921765626?text=Ol%C3%A1%20Geniayla%20Ess%C3%AAncia%2C%20gostaria%20de%20encomendar%20%C3%A1gua." target="_blank" rel="noopener" class="btn btn-wa" data-i18n="nav.order">Encomendar</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="bubbles"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="slogan" data-i18n="hero.slogan">Água Pura, Vida Segura.</span>
+      <h1 data-i18n="hero.title">Água purificada que <span class="accent">cuida da sua família</span></h1>
+      <p class="lead" data-i18n="hero.lead">A Geniayla Essência leva água limpa, segura e a preços acessíveis a todas as famílias de Luanda — com entrega ao domicílio e o carinho de quem trata cada cliente como parte da família.</p>
+      <div class="hero-cta">
+        <a href="https://wa.me/244921765626?text=Ol%C3%A1%20Geniayla%20Ess%C3%AAncia%2C%20gostaria%20de%20encomendar%20%C3%A1gua." target="_blank" rel="noopener" class="btn btn-wa" data-i18n="hero.cta1">💧 Encomendar pelo WhatsApp</a>
+        <a href="#sobre" class="btn btn-light" data-i18n="hero.cta2">Conhecer a marca</a>
+      </div>
+      <div class="hero-stats">
+        <div class="st"><b>100%</b><span data-i18n="hero.stat1">Água analisada e segura</span></div>
+        <div class="st"><b>Luanda</b><span data-i18n="hero.stat2">Entrega ao domicílio</span></div>
+        <div class="st"><b>2025</b><span data-i18n="hero.stat3">Uma marca de família</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card"><img src="loja.jpg" alt="Loja Água Ayla — Geniayla Essência em Luanda"></div>
+      <div class="hero-badge"><span class="dot">✅</span> <span data-i18n="hero.badge">Pureza que cuida<br>da sua família</span></div>
+    </div>
+  </div>
+  <div class="wave"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#EAF4FF" d="M0,32L60,37.3C120,43,240,53,360,53.3C480,53,600,43,720,37.3C840,32,960,32,1080,37.3C1200,43,1320,53,1380,58.7L1440,64L1440,70L0,70Z"></path></svg></div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust">
+  <div class="container trust-grid">
+    <div class="trust-item"><div class="ic">🧪</div><div><b data-i18n="trust.1t">Água analisada</b><span data-i18n="trust.1s">Controlo de qualidade regular</span></div></div>
+    <div class="trust-item"><div class="ic">🚚</div><div><b data-i18n="trust.2t">Entrega ao domicílio</b><span data-i18n="trust.2s">Recebe em casa, em Luanda</span></div></div>
+    <div class="trust-item"><div class="ic">💰</div><div><b data-i18n="trust.3t">Preços acessíveis</b><span data-i18n="trust.3s">Água de qualidade para todos</span></div></div>
+    <div class="trust-item"><div class="ic">📜</div><div><b data-i18n="trust.4t">Legalmente certificada</b><span data-i18n="trust.4s">Decretos 261/11 e 129/23</span></div></div>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <span class="tag" data-i18n="about.tag">Desde 2025 · Luanda</span>
+      <img src="loja.jpg" alt="Espaço da Geniayla Essência / Água Ayla">
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow" data-i18n="about.eyebrow">Sobre Nós</span>
+      <h2 data-i18n="about.title">Mais do que água. Uma marca de família.</h2>
+      <p class="lead" data-i18n="about.p1">A <strong>Geniayla Essência</strong> é uma empresa angolana fundada em 2025, com sede na Maianga, Luanda. Nasceu de um sonho de família do fundador, <strong>Sr. Manuel José</strong>, e o próprio nome une os nomes dos seus filhos: <strong>Gé</strong>nesis e <strong>Ayla</strong>.</p>
+      <p class="lead" data-i18n="about.p2">Por isso não vendemos apenas água purificada — entregamos cuidado, confiança e bem-estar às famílias angolanas, garantindo o acesso a água limpa e segura a quem mais precisa.</p>
+      <div class="values">
+        <div class="value"><span class="em">💙</span><b data-i18n="about.v1t">Cuidado</b><span data-i18n="about.v1s">Tratamos cada cliente como família.</span></div>
+        <div class="value"><span class="em">🛡️</span><b data-i18n="about.v2t">Confiança</b><span data-i18n="about.v2s">Transparência e água segura, sempre.</span></div>
+        <div class="value"><span class="em">💧</span><b data-i18n="about.v3t">Pureza</b><span data-i18n="about.v3s">Limpeza e qualidade em cada litro.</span></div>
+        <div class="value"><span class="em">🤝</span><b data-i18n="about.v4t">Proximidade</b><span data-i18n="about.v4s">Comunicação próxima e acessível.</span></div>
+      </div>
+      <div class="mission">
+        <b data-i18n="about.missionLabel">A nossa missão</b>
+        <p data-i18n="about.mission">“Garantir que todas as famílias tenham acesso a água limpa e segura, a preços acessíveis, contribuindo para o bem-estar da comunidade.”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="section" id="produtos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="prod.eyebrow">Produtos</span>
+      <h2 data-i18n="prod.title">Água purificada para a sua casa</h2>
+      <p data-i18n="prod.p">Água tratada e analisada, pronta a beber. Escolha o formato ideal para a sua família e encomende em segundos.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="card-media"><img src="produto-garrafao.svg" alt="Garrafão de água purificada 20L"></div>
+        <div class="card-body">
+          <h3 data-i18n="prod.1t">Garrafão 20L</h3>
+          <p data-i18n="prod.1p">O clássico para o dia a dia da família. Ideal para dispensadores de água em casa ou no escritório.</p>
+          <ul><li data-i18n="prod.1l1">Água purificada e analisada</li><li data-i18n="prod.1l2">Recarga disponível</li><li data-i18n="prod.1l3">Entrega ao domicílio</li></ul>
+          <div class="price" data-i18n="prod.1price">Desde 2.000 Kz <small>preço indicativo · fale connosco</small></div>
+          <a href="https://wa.me/244921765626?text=Ol%C3%A1!%20Quero%20encomendar%20o%20Garraf%C3%A3o%2020L." target="_blank" rel="noopener" class="btn btn-primary" data-i18n="prod.order">Encomendar</a>
+        </div>
+      </div>
+      <div class="card pop reveal">
+        <span class="flag" data-i18n="prod.popular">Popular</span>
+        <div class="card-media"><img src="produto-pack.svg" alt="Pack de garrafas de água"></div>
+        <div class="card-body">
+          <h3 data-i18n="prod.2t">Pack de Garrafas</h3>
+          <p data-i18n="prod.2p">Prático para levar para todo o lado — trabalho, escola ou viagens. Água segura em qualquer momento.</p>
+          <ul><li data-i18n="prod.2l1">Vários formatos disponíveis</li><li data-i18n="prod.2l2">Ideal para eventos e família</li><li data-i18n="prod.2l3">Qualidade garantida</li></ul>
+          <div class="price" data-i18n="prod.2price">Desde 2.500 Kz <small>preço indicativo · fale connosco</small></div>
+          <a href="https://wa.me/244921765626?text=Ol%C3%A1!%20Quero%20encomendar%20um%20Pack%20de%20Garrafas." target="_blank" rel="noopener" class="btn btn-primary" data-i18n="prod.order">Encomendar</a>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="card-media"><img src="produto-garrafao.svg" alt="Recarga de garrafão de água"></div>
+        <div class="card-body">
+          <h3 data-i18n="prod.3t">Recarga de Garrafão</h3>
+          <p data-i18n="prod.3p">Troca o seu garrafão vazio por um cheio de água purificada. Mais económico e sustentável.</p>
+          <ul><li data-i18n="prod.3l1">Solução económica</li><li data-i18n="prod.3l2">Mais amiga do ambiente</li><li data-i18n="prod.3l3">Rápida e prática</li></ul>
+          <div class="price" data-i18n="prod.3price">Desde 1.200 Kz <small>preço indicativo · fale connosco</small></div>
+          <a href="https://wa.me/244921765626?text=Ol%C3%A1!%20Quero%20fazer%20a%20recarga%20de%20um%20garraf%C3%A3o." target="_blank" rel="noopener" class="btn btn-primary" data-i18n="prod.order">Encomendar</a>
+        </div>
+      </div>
+    </div>
+    <p class="prod-note reveal" data-i18n="prod.note">💧 Valores indicativos em kwanzas (Kz), sujeitos a zona de entrega e quantidade. Contacte-nos pelo WhatsApp para o preço exato e condições de entrega.</p>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="section" id="como" style="background:#fff">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="how.eyebrow">Como funciona</span>
+      <h2 data-i18n="how.title">Água em casa, em 3 passos</h2>
+      <p data-i18n="how.p">Encomendar é simples e rápido. Do WhatsApp até à sua porta.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">1</div><div class="em">📱</div><h3 data-i18n="how.1t">Faça o pedido</h3><p data-i18n="how.1p">Envie mensagem no WhatsApp ou preencha o formulário com o produto e a sua morada.</p></div>
+      <div class="step reveal"><div class="num">2</div><div class="em">💧</div><h3 data-i18n="how.2t">Preparamos a água</h3><p data-i18n="how.2p">Separamos a sua água purificada e analisada, pronta a beber com total segurança.</p></div>
+      <div class="step reveal"><div class="num">3</div><div class="em">🏠</div><h3 data-i18n="how.3t">Entregamos em casa</h3><p data-i18n="how.3p">Levamos até si, em Luanda, e acompanhamos para garantir a sua satisfação.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section" id="servicos" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="svc.eyebrow">Serviços</span>
+      <h2 data-i18n="svc.title">O que fazemos por si</h2>
+      <p data-i18n="svc.p">Do tratamento da água até à sua porta — um serviço próximo, organizado e de confiança.</p>
+    </div>
+    <div class="svc">
+      <div class="svc-item reveal"><div class="s-ic">💧</div><h3 data-i18n="svc.1t">Purificação da Água</h3><p data-i18n="svc.1p">Água tratada segundo os padrões de qualidade exigidos por lei, com análises regulares.</p></div>
+      <div class="svc-item reveal"><div class="s-ic">🛵</div><h3 data-i18n="svc.2t">Entrega ao Domicílio</h3><p data-i18n="svc.2p">Levamos a água segura diretamente a sua casa, em Luanda, com rapidez.</p></div>
+      <div class="svc-item reveal"><div class="s-ic">📞</div><h3 data-i18n="svc.3t">Atendimento Próximo</h3><p data-i18n="svc.3p">Resposta a chamadas e mensagens em até 24 horas. Estamos sempre por perto.</p></div>
+      <div class="svc-item reveal"><div class="s-ic">🤝</div><h3 data-i18n="svc.4t">Acompanhamento Pós-Venda</h3><p data-i18n="svc.4p">Contactamos após a entrega para garantir que ficou tudo a seu gosto.</p></div>
+    </div>
+    <div class="future reveal">
+      <span style="font-family:'Montserrat';font-weight:800;color:var(--red)" data-i18n="svc.future">A crescer em 2026 →</span>
+      <span class="fi">💊 <span data-i18n="svc.f1">Farmácia</span></span>
+      <span class="fi">🖨️ <span data-i18n="svc.f2">Gráfica</span></span>
+      <span class="fi">🛒 <span data-i18n="svc.f3">Loja online</span></span>
+      <span class="fi">🎁 <span data-i18n="svc.f4">Fidelização</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- PORQUE -->
+<section class="section" id="porque">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" style="color:#7ec8f5" data-i18n="why.eyebrow">Porquê a Geniayla</span>
+      <h2 data-i18n="why.title">A escolha de confiança em Luanda</h2>
+      <p data-i18n="why.p">Combinamos qualidade, preço justo e proximidade — algo que muitas empresas do setor ainda não oferecem.</p>
+    </div>
+    <div class="why">
+      <div class="why-item reveal"><div class="n">01</div><h3 data-i18n="why.1t">Qualidade garantida</h3><p data-i18n="why.1p">Água analisada e conforme os decretos que regulam a água para consumo humano em Angola.</p></div>
+      <div class="why-item reveal"><div class="n">02</div><h3 data-i18n="why.2t">Preço acessível</h3><p data-i18n="why.2p">Acreditamos que água segura é um direito de todas as famílias, independentemente do rendimento.</p></div>
+      <div class="why-item reveal"><div class="n">03</div><h3 data-i18n="why.3t">Serviço de proximidade</h3><p data-i18n="why.3p">Entrega ao domicílio e uma comunicação próxima, como quem cuida de quem gosta.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="faq.eyebrow">Perguntas Frequentes</span>
+      <h2 data-i18n="faq.title">Ficou com alguma dúvida?</h2>
+      <p data-i18n="faq.p">Reunimos as perguntas mais comuns sobre a nossa água e o nosso serviço.</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item reveal"><button class="faq-q"><span data-i18n="faq.1q">A água é realmente segura para beber?</span> <span class="pm">+</span></button><div class="faq-a"><p data-i18n="faq.1a">Sim. A nossa água é purificada e analisada regularmente, cumprindo os critérios de qualidade definidos pela legislação angolana (Decreto Presidencial n.º 261/11), que estabelece os parâmetros físico-químicos e microbiológicos da água para consumo humano.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q"><span data-i18n="faq.2q">Quais são os preços?</span> <span class="pm">+</span></button><div class="faq-a"><p data-i18n="faq.2a">Praticamos preços acessíveis para que todas as famílias tenham acesso a água de qualidade. Para o valor atualizado de cada produto, fale connosco pelo WhatsApp — respondemos rapidamente com todas as opções.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q"><span data-i18n="faq.3q">Fazem entrega na minha zona?</span> <span class="pm">+</span></button><div class="faq-a"><p data-i18n="faq.3a">Entregamos ao domicílio em Luanda. Envie-nos a sua localização pelo WhatsApp e confirmamos a disponibilidade de entrega na sua área.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q"><span data-i18n="faq.4q">Como é feito o processo de purificação?</span> <span class="pm">+</span></button><div class="faq-a"><p data-i18n="faq.4a">A água passa por um processo de tratamento e purificação que remove impurezas, seguido de análises laboratoriais que garantem a sua segurança antes de chegar até si.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q"><span data-i18n="faq.5q">Como faço uma encomenda?</span> <span class="pm">+</span></button><div class="faq-a"><p data-i18n="faq.5a">É simples: clique em qualquer botão de "Encomendar", envie-nos mensagem no WhatsApp (921 765 626) ou ligue-nos. Indica o produto e a morada, e tratamos do resto.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section" id="contacto">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow" data-i18n="ct.eyebrow">Contacto</span>
+      <h2 data-i18n="ct.title">Fale connosco</h2>
+      <p data-i18n="ct.p">Estamos prontos para levar água segura até à sua casa. Escolha o canal que preferir.</p>
+      <div class="ci-list">
+        <a href="https://wa.me/244921765626" target="_blank" rel="noopener" class="ci"><div class="ic">💬</div><div><b>WhatsApp</b><span>921 765 626 · 921 765 726</span></div></a>
+        <a href="tel:+244921765626" class="ci"><div class="ic">📞</div><div><b data-i18n="ct.phone">Telefone</b><span>+244 921 765 626</span></div></a>
+        <a href="https://instagram.com/agua_ayla" target="_blank" rel="noopener" class="ci"><div class="ic">📸</div><div><b>Instagram</b><span>@agua_ayla</span></div></a>
+        <div class="ci"><div class="ic">📍</div><div><b data-i18n="ct.location">Localização</b><span>Maianga · Prenda, Lote 18 · Luanda, Angola</span></div></div>
+      </div>
+    </div>
+    <form class="form reveal" id="contactForm">
+      <h3 data-i18n="ct.formTitle">Peça o seu orçamento</h3>
+      <p data-i18n="ct.formP">Preencha e enviamos-lhe a resposta pelo WhatsApp.</p>
+      <div class="field"><label for="nome" data-i18n="ct.name">Nome</label><input type="text" id="nome" data-i18n-ph="ct.namePh" placeholder="O seu nome" required></div>
+      <div class="field"><label for="zona" data-i18n="ct.zone">Zona de entrega</label><input type="text" id="zona" data-i18n-ph="ct.zonePh" placeholder="Ex.: Prenda, Maianga…" required></div>
+      <div class="field"><label for="msg" data-i18n="ct.msg">Mensagem</label><textarea id="msg" data-i18n-ph="ct.msgPh" placeholder="Que produto pretende? Quantidade?"></textarea></div>
+      <button type="submit" class="btn btn-wa" data-i18n="ct.send">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#inicio" class="brand"><img src="logo.jpg" alt="Geniayla Essência" style="height:44px;border-radius:8px"><span class="bt"><b>Geniayla Essência</b><span>Água Ayla</span></span></a>
+        <p data-i18n="foot.tagline">Água pura, vida segura. Cuidamos da saúde das famílias angolanas com água limpa, segura e acessível.</p>
+        <div class="social">
+          <a href="https://instagram.com/agua_ayla" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+          <a href="https://wa.me/244921765626" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot.nav">Navegação</h4>
+        <a href="#sobre" data-i18n="nav.about">Sobre Nós</a>
+        <a href="#produtos" data-i18n="nav.products">Produtos</a>
+        <a href="#servicos" data-i18n="nav.services">Serviços</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="nav.contact">Contacto</h4>
+        <p>921 765 626</p>
+        <p>921 765 726</p>
+        <a href="https://instagram.com/agua_ayla" target="_blank" rel="noopener">@agua_ayla</a>
+        <p>Maianga, Luanda</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot.cert">Certificação</h4>
+        <p>Decreto Presidencial 261/11</p>
+        <p>Decreto Presidencial 129/23</p>
+        <p data-i18n="foot.certp">Água analisada e segura</p>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span data-i18n="foot.rights">© 2026 Geniayla Essência — Comércio e Prestação de Serviços, Lda. Todos os direitos reservados.</span>
+      <span>Luanda · Angola</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Topo">↑</button>
+<a href="https://wa.me/244921765626?text=Ol%C3%A1%20Geniayla%20Ess%C3%AAncia!" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">💬</a>
+
+<script>
+/* ============ TRADUÇÃO / TRANSLATION / TRADUCTION ============ */
+const I18N={
+ pt:{
+  "meta.title":"Geniayla Essência | Água Pura, Vida Segura",
+  "nav.home":"Início","nav.about":"Sobre Nós","nav.products":"Produtos","nav.services":"Serviços","nav.faq":"FAQ","nav.contact":"Contacto","nav.order":"Encomendar",
+  "hero.slogan":"Água Pura, Vida Segura.","hero.title":'Água purificada que <span class="accent">cuida da sua família</span>',
+  "hero.lead":"A Geniayla Essência leva água limpa, segura e a preços acessíveis a todas as famílias de Luanda — com entrega ao domicílio e o carinho de quem trata cada cliente como parte da família.",
+  "hero.cta1":"💧 Encomendar pelo WhatsApp","hero.cta2":"Conhecer a marca",
+  "hero.stat1":"Água analisada e segura","hero.stat2":"Entrega ao domicílio","hero.stat3":"Uma marca de família","hero.badge":"Pureza que cuida<br>da sua família",
+  "trust.1t":"Água analisada","trust.1s":"Controlo de qualidade regular","trust.2t":"Entrega ao domicílio","trust.2s":"Recebe em casa, em Luanda","trust.3t":"Preços acessíveis","trust.3s":"Água de qualidade para todos","trust.4t":"Legalmente certificada","trust.4s":"Decretos 261/11 e 129/23",
+  "about.tag":"Desde 2025 · Luanda","about.eyebrow":"Sobre Nós","about.title":"Mais do que água. Uma marca de família.",
+  "about.p1":'A <strong>Geniayla Essência</strong> é uma empresa angolana fundada em 2025, com sede na Maianga, Luanda. Nasceu de um sonho de família do fundador, <strong>Sr. Manuel José</strong>, e o próprio nome une os nomes dos seus filhos: <strong>Gé</strong>nesis e <strong>Ayla</strong>.',
+  "about.p2":"Por isso não vendemos apenas água purificada — entregamos cuidado, confiança e bem-estar às famílias angolanas, garantindo o acesso a água limpa e segura a quem mais precisa.",
+  "about.v1t":"Cuidado","about.v1s":"Tratamos cada cliente como família.","about.v2t":"Confiança","about.v2s":"Transparência e água segura, sempre.","about.v3t":"Pureza","about.v3s":"Limpeza e qualidade em cada litro.","about.v4t":"Proximidade","about.v4s":"Comunicação próxima e acessível.",
+  "about.missionLabel":"A nossa missão","about.mission":"“Garantir que todas as famílias tenham acesso a água limpa e segura, a preços acessíveis, contribuindo para o bem-estar da comunidade.”",
+  "prod.eyebrow":"Produtos","prod.title":"Água purificada para a sua casa","prod.p":"Água tratada e analisada, pronta a beber. Escolha o formato ideal para a sua família e encomende em segundos.",
+  "prod.price":"Preço sob consulta <small>Fale connosco no WhatsApp</small>","prod.order":"Encomendar","prod.popular":"Popular",
+  "prod.1price":"Desde 2.000 Kz <small>preço indicativo · fale connosco</small>","prod.2price":"Desde 2.500 Kz <small>preço indicativo · fale connosco</small>","prod.3price":"Desde 1.200 Kz <small>preço indicativo · fale connosco</small>",
+  "prod.note":"💧 Valores indicativos em kwanzas (Kz), sujeitos a zona de entrega e quantidade. Contacte-nos pelo WhatsApp para o preço exato e condições de entrega.",
+  "prod.1t":"Garrafão 20L","prod.1p":"O clássico para o dia a dia da família. Ideal para dispensadores de água em casa ou no escritório.","prod.1l1":"Água purificada e analisada","prod.1l2":"Recarga disponível","prod.1l3":"Entrega ao domicílio",
+  "prod.2t":"Pack de Garrafas","prod.2p":"Prático para levar para todo o lado — trabalho, escola ou viagens. Água segura em qualquer momento.","prod.2l1":"Vários formatos disponíveis","prod.2l2":"Ideal para eventos e família","prod.2l3":"Qualidade garantida",
+  "prod.3t":"Recarga de Garrafão","prod.3p":"Troca o seu garrafão vazio por um cheio de água purificada. Mais económico e sustentável.","prod.3l1":"Solução económica","prod.3l2":"Mais amiga do ambiente","prod.3l3":"Rápida e prática",
+  "how.eyebrow":"Como funciona","how.title":"Água em casa, em 3 passos","how.p":"Encomendar é simples e rápido. Do WhatsApp até à sua porta.",
+  "how.1t":"Faça o pedido","how.1p":"Envie mensagem no WhatsApp ou preencha o formulário com o produto e a sua morada.","how.2t":"Preparamos a água","how.2p":"Separamos a sua água purificada e analisada, pronta a beber com total segurança.","how.3t":"Entregamos em casa","how.3p":"Levamos até si, em Luanda, e acompanhamos para garantir a sua satisfação.",
+  "svc.eyebrow":"Serviços","svc.title":"O que fazemos por si","svc.p":"Do tratamento da água até à sua porta — um serviço próximo, organizado e de confiança.",
+  "svc.1t":"Purificação da Água","svc.1p":"Água tratada segundo os padrões de qualidade exigidos por lei, com análises regulares.","svc.2t":"Entrega ao Domicílio","svc.2p":"Levamos a água segura diretamente a sua casa, em Luanda, com rapidez.","svc.3t":"Atendimento Próximo","svc.3p":"Resposta a chamadas e mensagens em até 24 horas. Estamos sempre por perto.","svc.4t":"Acompanhamento Pós-Venda","svc.4p":"Contactamos após a entrega para garantir que ficou tudo a seu gosto.",
+  "svc.future":"A crescer em 2026 →","svc.f1":"Farmácia","svc.f2":"Gráfica","svc.f3":"Loja online","svc.f4":"Fidelização",
+  "why.eyebrow":"Porquê a Geniayla","why.title":"A escolha de confiança em Luanda","why.p":"Combinamos qualidade, preço justo e proximidade — algo que muitas empresas do setor ainda não oferecem.",
+  "why.1t":"Qualidade garantida","why.1p":"Água analisada e conforme os decretos que regulam a água para consumo humano em Angola.","why.2t":"Preço acessível","why.2p":"Acreditamos que água segura é um direito de todas as famílias, independentemente do rendimento.","why.3t":"Serviço de proximidade","why.3p":"Entrega ao domicílio e uma comunicação próxima, como quem cuida de quem gosta.",
+  "faq.eyebrow":"Perguntas Frequentes","faq.title":"Ficou com alguma dúvida?","faq.p":"Reunimos as perguntas mais comuns sobre a nossa água e o nosso serviço.",
+  "faq.1q":"A água é realmente segura para beber?","faq.1a":"Sim. A nossa água é purificada e analisada regularmente, cumprindo os critérios de qualidade definidos pela legislação angolana (Decreto Presidencial n.º 261/11), que estabelece os parâmetros físico-químicos e microbiológicos da água para consumo humano.",
+  "faq.2q":"Quais são os preços?","faq.2a":"Praticamos preços acessíveis para que todas as famílias tenham acesso a água de qualidade. Para o valor atualizado de cada produto, fale connosco pelo WhatsApp — respondemos rapidamente com todas as opções.",
+  "faq.3q":"Fazem entrega na minha zona?","faq.3a":"Entregamos ao domicílio em Luanda. Envie-nos a sua localização pelo WhatsApp e confirmamos a disponibilidade de entrega na sua área.",
+  "faq.4q":"Como é feito o processo de purificação?","faq.4a":"A água passa por um processo de tratamento e purificação que remove impurezas, seguido de análises laboratoriais que garantem a sua segurança antes de chegar até si.",
+  "faq.5q":"Como faço uma encomenda?","faq.5a":'É simples: clique em qualquer botão de "Encomendar", envie-nos mensagem no WhatsApp (921 765 626) ou ligue-nos. Indica o produto e a morada, e tratamos do resto.',
+  "ct.eyebrow":"Contacto","ct.title":"Fale connosco","ct.p":"Estamos prontos para levar água segura até à sua casa. Escolha o canal que preferir.","ct.phone":"Telefone","ct.location":"Localização",
+  "ct.formTitle":"Peça o seu orçamento","ct.formP":"Preencha e enviamos-lhe a resposta pelo WhatsApp.","ct.name":"Nome","ct.namePh":"O seu nome","ct.zone":"Zona de entrega","ct.zonePh":"Ex.: Prenda, Maianga…","ct.msg":"Mensagem","ct.msgPh":"Que produto pretende? Quantidade?","ct.send":"Enviar pelo WhatsApp",
+  "foot.tagline":"Água pura, vida segura. Cuidamos da saúde das famílias angolanas com água limpa, segura e acessível.","foot.nav":"Navegação","foot.cert":"Certificação","foot.certp":"Água analisada e segura","foot.rights":"© 2026 Geniayla Essência — Comércio e Prestação de Serviços, Lda. Todos os direitos reservados."
+ },
+ en:{
+  "meta.title":"Geniayla Essência | Pure Water, Safe Life",
+  "nav.home":"Home","nav.about":"About Us","nav.products":"Products","nav.services":"Services","nav.faq":"FAQ","nav.contact":"Contact","nav.order":"Order now",
+  "hero.slogan":"Pure Water, Safe Life.","hero.title":'Purified water that <span class="accent">cares for your family</span>',
+  "hero.lead":"Geniayla Essência brings clean, safe and affordable water to every family in Luanda — with home delivery and the care of someone who treats each customer like family.",
+  "hero.cta1":"💧 Order on WhatsApp","hero.cta2":"Discover the brand",
+  "hero.stat1":"Tested, safe water","hero.stat2":"Home delivery","hero.stat3":"A family brand","hero.badge":"Purity that cares<br>for your family",
+  "trust.1t":"Tested water","trust.1s":"Regular quality control","trust.2t":"Home delivery","trust.2s":"Delivered to your home in Luanda","trust.3t":"Affordable prices","trust.3s":"Quality water for everyone","trust.4t":"Legally certified","trust.4s":"Decrees 261/11 and 129/23",
+  "about.tag":"Since 2025 · Luanda","about.eyebrow":"About Us","about.title":"More than water. A family brand.",
+  "about.p1":'<strong>Geniayla Essência</strong> is an Angolan company founded in 2025, based in Maianga, Luanda. It was born from the family dream of its founder, <strong>Mr. Manuel José</strong>, and its very name unites his children’s names: <strong>Gé</strong>nesis and <strong>Ayla</strong>.',
+  "about.p2":"That is why we don’t just sell purified water — we deliver care, trust and well-being to Angolan families, ensuring access to clean, safe water for those who need it most.",
+  "about.v1t":"Care","about.v1s":"We treat every customer like family.","about.v2t":"Trust","about.v2s":"Transparency and safe water, always.","about.v3t":"Purity","about.v3s":"Cleanliness and quality in every litre.","about.v4t":"Closeness","about.v4s":"Close and accessible communication.",
+  "about.missionLabel":"Our mission","about.mission":"“To ensure that every family has access to clean, safe water at affordable prices, contributing to the well-being of the community.”",
+  "prod.eyebrow":"Products","prod.title":"Purified water for your home","prod.p":"Treated and tested water, ready to drink. Choose the ideal format for your family and order in seconds.",
+  "prod.price":"Price on request <small>Talk to us on WhatsApp</small>","prod.order":"Order now","prod.popular":"Popular",
+  "prod.1price":"From 2,000 Kz <small>indicative price · contact us</small>","prod.2price":"From 2,500 Kz <small>indicative price · contact us</small>","prod.3price":"From 1,200 Kz <small>indicative price · contact us</small>",
+  "prod.note":"💧 Indicative prices in kwanzas (Kz), subject to delivery area and quantity. Contact us on WhatsApp for the exact price and delivery conditions.",
+  "prod.1t":"20L Water Bottle","prod.1p":"The everyday classic for the family. Ideal for water dispensers at home or in the office.","prod.1l1":"Purified and tested water","prod.1l2":"Refill available","prod.1l3":"Home delivery",
+  "prod.2t":"Bottle Pack","prod.2p":"Handy to take anywhere — work, school or travel. Safe water at any moment.","prod.2l1":"Several formats available","prod.2l2":"Great for events and family","prod.2l3":"Guaranteed quality",
+  "prod.3t":"Bottle Refill","prod.3p":"Swap your empty bottle for one full of purified water. More economical and sustainable.","prod.3l1":"Economical solution","prod.3l2":"More eco-friendly","prod.3l3":"Fast and practical",
+  "how.eyebrow":"How it works","how.title":"Water at home in 3 steps","how.p":"Ordering is simple and fast. From WhatsApp to your door.",
+  "how.1t":"Place your order","how.1p":"Message us on WhatsApp or fill in the form with the product and your address.","how.2t":"We prepare the water","how.2p":"We set aside your purified, tested water, ready to drink in complete safety.","how.3t":"We deliver to your home","how.3p":"We bring it to you in Luanda and follow up to ensure your satisfaction.",
+  "svc.eyebrow":"Services","svc.title":"What we do for you","svc.p":"From water treatment to your door — a close, organised and trustworthy service.",
+  "svc.1t":"Water Purification","svc.1p":"Water treated to the quality standards required by law, with regular testing.","svc.2t":"Home Delivery","svc.2p":"We bring safe water straight to your home in Luanda, quickly.","svc.3t":"Close Support","svc.3p":"We answer calls and messages within 24 hours. We’re always nearby.","svc.4t":"After-Sales Follow-Up","svc.4p":"We contact you after delivery to make sure everything was to your liking.",
+  "svc.future":"Growing in 2026 →","svc.f1":"Pharmacy","svc.f2":"Print shop","svc.f3":"Online store","svc.f4":"Loyalty program",
+  "why.eyebrow":"Why Geniayla","why.title":"The trusted choice in Luanda","why.p":"We combine quality, fair pricing and closeness — something many companies in the sector still don’t offer.",
+  "why.1t":"Guaranteed quality","why.1p":"Tested water, compliant with the decrees regulating water for human consumption in Angola.","why.2t":"Affordable price","why.2p":"We believe safe water is a right for every family, regardless of income.","why.3t":"A close service","why.3p":"Home delivery and close communication, like someone who cares for the people they love.",
+  "faq.eyebrow":"Frequently Asked Questions","faq.title":"Still have questions?","faq.p":"We’ve gathered the most common questions about our water and our service.",
+  "faq.1q":"Is the water really safe to drink?","faq.1a":"Yes. Our water is purified and tested regularly, meeting the quality criteria set by Angolan law (Presidential Decree no. 261/11), which defines the physical-chemical and microbiological parameters for drinking water.",
+  "faq.2q":"What are the prices?","faq.2a":"We keep prices affordable so every family can access quality water. For the current price of each product, contact us on WhatsApp — we reply quickly with all the options.",
+  "faq.3q":"Do you deliver to my area?","faq.3a":"We deliver to homes across Luanda. Send us your location on WhatsApp and we’ll confirm delivery availability in your area.",
+  "faq.4q":"How is the purification done?","faq.4a":"The water goes through a treatment and purification process that removes impurities, followed by laboratory testing that guarantees its safety before it reaches you.",
+  "faq.5q":"How do I place an order?","faq.5a":'It’s simple: click any "Order" button, message us on WhatsApp (921 765 626) or call us. Tell us the product and address, and we’ll handle the rest.',
+  "ct.eyebrow":"Contact","ct.title":"Get in touch","ct.p":"We’re ready to bring safe water to your home. Choose the channel you prefer.","ct.phone":"Phone","ct.location":"Location",
+  "ct.formTitle":"Request your quote","ct.formP":"Fill in the form and we’ll reply on WhatsApp.","ct.name":"Name","ct.namePh":"Your name","ct.zone":"Delivery area","ct.zonePh":"E.g.: Prenda, Maianga…","ct.msg":"Message","ct.msgPh":"Which product do you want? Quantity?","ct.send":"Send via WhatsApp",
+  "foot.tagline":"Pure water, safe life. We care for the health of Angolan families with clean, safe and affordable water.","foot.nav":"Navigation","foot.cert":"Certification","foot.certp":"Tested, safe water","foot.rights":"© 2026 Geniayla Essência — Comércio e Prestação de Serviços, Lda. All rights reserved."
+ },
+ fr:{
+  "meta.title":"Geniayla Essência | Eau Pure, Vie Sûre",
+  "nav.home":"Accueil","nav.about":"À propos","nav.products":"Produits","nav.services":"Services","nav.faq":"FAQ","nav.contact":"Contact","nav.order":"Commander",
+  "hero.slogan":"Eau Pure, Vie Sûre.","hero.title":'De l’eau purifiée qui <span class="accent">prend soin de votre famille</span>',
+  "hero.lead":"Geniayla Essência apporte une eau propre, sûre et abordable à toutes les familles de Luanda — avec livraison à domicile et l’attention de ceux qui traitent chaque client comme un membre de la famille.",
+  "hero.cta1":"💧 Commander sur WhatsApp","hero.cta2":"Découvrir la marque",
+  "hero.stat1":"Eau analysée et sûre","hero.stat2":"Livraison à domicile","hero.stat3":"Une marque familiale","hero.badge":"La pureté qui prend soin<br>de votre famille",
+  "trust.1t":"Eau analysée","trust.1s":"Contrôle qualité régulier","trust.2t":"Livraison à domicile","trust.2s":"Livrée chez vous, à Luanda","trust.3t":"Prix abordables","trust.3s":"Une eau de qualité pour tous","trust.4t":"Légalement certifiée","trust.4s":"Décrets 261/11 et 129/23",
+  "about.tag":"Depuis 2025 · Luanda","about.eyebrow":"À propos","about.title":"Plus que de l’eau. Une marque familiale.",
+  "about.p1":'<strong>Geniayla Essência</strong> est une entreprise angolaise fondée en 2025, basée à Maianga, Luanda. Née du rêve familial de son fondateur, <strong>M. Manuel José</strong>, son nom réunit ceux de ses enfants : <strong>Gé</strong>nesis et <strong>Ayla</strong>.',
+  "about.p2":"C’est pourquoi nous ne vendons pas seulement de l’eau purifiée — nous offrons soin, confiance et bien-être aux familles angolaises, en garantissant l’accès à une eau propre et sûre à ceux qui en ont le plus besoin.",
+  "about.v1t":"Soin","about.v1s":"Nous traitons chaque client comme la famille.","about.v2t":"Confiance","about.v2s":"Transparence et eau sûre, toujours.","about.v3t":"Pureté","about.v3s":"Propreté et qualité à chaque litre.","about.v4t":"Proximité","about.v4s":"Une communication proche et accessible.",
+  "about.missionLabel":"Notre mission","about.mission":"« Garantir que chaque famille ait accès à une eau propre et sûre, à des prix abordables, en contribuant au bien-être de la communauté. »",
+  "prod.eyebrow":"Produits","prod.title":"De l’eau purifiée pour votre foyer","prod.p":"Une eau traitée et analysée, prête à boire. Choisissez le format idéal pour votre famille et commandez en quelques secondes.",
+  "prod.price":"Prix sur demande <small>Contactez-nous sur WhatsApp</small>","prod.order":"Commander","prod.popular":"Populaire",
+  "prod.1price":"Dès 2 000 Kz <small>prix indicatif · contactez-nous</small>","prod.2price":"Dès 2 500 Kz <small>prix indicatif · contactez-nous</small>","prod.3price":"Dès 1 200 Kz <small>prix indicatif · contactez-nous</small>",
+  "prod.note":"💧 Prix indicatifs en kwanzas (Kz), selon la zone de livraison et la quantité. Contactez-nous sur WhatsApp pour le prix exact et les conditions de livraison.",
+  "prod.1t":"Bonbonne 20L","prod.1p":"Le classique du quotidien pour la famille. Idéal pour les fontaines à eau à la maison ou au bureau.","prod.1l1":"Eau purifiée et analysée","prod.1l2":"Recharge disponible","prod.1l3":"Livraison à domicile",
+  "prod.2t":"Pack de Bouteilles","prod.2p":"Pratique à emporter partout — travail, école ou voyages. De l’eau sûre à tout moment.","prod.2l1":"Plusieurs formats disponibles","prod.2l2":"Idéal pour les événements et la famille","prod.2l3":"Qualité garantie",
+  "prod.3t":"Recharge de Bonbonne","prod.3p":"Échangez votre bonbonne vide contre une pleine d’eau purifiée. Plus économique et durable.","prod.3l1":"Solution économique","prod.3l2":"Plus respectueuse de l’environnement","prod.3l3":"Rapide et pratique",
+  "how.eyebrow":"Comment ça marche","how.title":"De l’eau chez vous en 3 étapes","how.p":"Commander est simple et rapide. De WhatsApp à votre porte.",
+  "how.1t":"Passez commande","how.1p":"Écrivez-nous sur WhatsApp ou remplissez le formulaire avec le produit et votre adresse.","how.2t":"Nous préparons l’eau","how.2p":"Nous préparons votre eau purifiée et analysée, prête à boire en toute sécurité.","how.3t":"Nous livrons chez vous","how.3p":"Nous vous l’apportons à Luanda et assurons un suivi pour garantir votre satisfaction.",
+  "svc.eyebrow":"Services","svc.title":"Ce que nous faisons pour vous","svc.p":"Du traitement de l’eau jusqu’à votre porte — un service proche, organisé et fiable.",
+  "svc.1t":"Purification de l’Eau","svc.1p":"Eau traitée selon les normes de qualité exigées par la loi, avec des analyses régulières.","svc.2t":"Livraison à Domicile","svc.2p":"Nous apportons une eau sûre directement chez vous, à Luanda, rapidement.","svc.3t":"Service Proche","svc.3p":"Réponse aux appels et messages sous 24 heures. Nous sommes toujours à proximité.","svc.4t":"Suivi Après-Vente","svc.4p":"Nous vous contactons après la livraison pour nous assurer que tout vous convient.",
+  "svc.future":"En croissance en 2026 →","svc.f1":"Pharmacie","svc.f2":"Imprimerie","svc.f3":"Boutique en ligne","svc.f4":"Fidélité",
+  "why.eyebrow":"Pourquoi Geniayla","why.title":"Le choix de confiance à Luanda","why.p":"Nous combinons qualité, prix juste et proximité — ce que beaucoup d’entreprises du secteur n’offrent pas encore.",
+  "why.1t":"Qualité garantie","why.1p":"Eau analysée et conforme aux décrets qui réglementent l’eau destinée à la consommation humaine en Angola.","why.2t":"Prix abordable","why.2p":"Nous croyons qu’une eau sûre est un droit pour chaque famille, quel que soit son revenu.","why.3t":"Un service de proximité","why.3p":"Livraison à domicile et communication proche, comme quelqu’un qui prend soin de ceux qu’il aime.",
+  "faq.eyebrow":"Questions Fréquentes","faq.title":"Une question ?","faq.p":"Nous avons réuni les questions les plus courantes sur notre eau et notre service.",
+  "faq.1q":"L’eau est-elle vraiment sûre à boire ?","faq.1a":"Oui. Notre eau est purifiée et analysée régulièrement, conformément aux critères de qualité définis par la législation angolaise (Décret présidentiel n° 261/11), qui fixe les paramètres physico-chimiques et microbiologiques de l’eau potable.",
+  "faq.2q":"Quels sont les prix ?","faq.2a":"Nous pratiquons des prix abordables afin que chaque famille puisse accéder à une eau de qualité. Pour le prix actualisé de chaque produit, contactez-nous sur WhatsApp — nous répondons rapidement avec toutes les options.",
+  "faq.3q":"Livrez-vous dans ma zone ?","faq.3a":"Nous livrons à domicile à Luanda. Envoyez-nous votre localisation sur WhatsApp et nous confirmerons la disponibilité de la livraison dans votre secteur.",
+  "faq.4q":"Comment se fait la purification ?","faq.4a":"L’eau passe par un processus de traitement et de purification qui élimine les impuretés, suivi d’analyses en laboratoire qui garantissent sa sécurité avant qu’elle ne vous parvienne.",
+  "faq.5q":"Comment passer une commande ?","faq.5a":"C’est simple : cliquez sur n’importe quel bouton « Commander », écrivez-nous sur WhatsApp (921 765 626) ou appelez-nous. Indiquez le produit et l’adresse, et nous nous occupons du reste.",
+  "ct.eyebrow":"Contact","ct.title":"Contactez-nous","ct.p":"Nous sommes prêts à apporter une eau sûre chez vous. Choisissez le canal que vous préférez.","ct.phone":"Téléphone","ct.location":"Localisation",
+  "ct.formTitle":"Demandez votre devis","ct.formP":"Remplissez le formulaire et nous vous répondrons sur WhatsApp.","ct.name":"Nom","ct.namePh":"Votre nom","ct.zone":"Zone de livraison","ct.zonePh":"Ex. : Prenda, Maianga…","ct.msg":"Message","ct.msgPh":"Quel produit souhaitez-vous ? Quantité ?","ct.send":"Envoyer via WhatsApp",
+  "foot.tagline":"Eau pure, vie sûre. Nous prenons soin de la santé des familles angolaises avec une eau propre, sûre et abordable.","foot.nav":"Navigation","foot.cert":"Certification","foot.certp":"Eau analysée et sûre","foot.rights":"© 2026 Geniayla Essência — Comércio e Prestação de Serviços, Lda. Tous droits réservés."
+ }
+};
+
+function applyLang(l){
+  const d=I18
